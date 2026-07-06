@@ -3,13 +3,13 @@ import ipaddress
 import pathlib
 from typing import Any
 
-from eth_enr import ENR
+from sil_enr import ENR
 
 from ddht import __version__
 from ddht.cli_commands import do_alexandria, do_crawl, do_main
 from ddht.constants import ProtocolVersion
 
-parser = argparse.ArgumentParser(description="Discovery V5 DHT")
+parser = argparse.ArgumentParser(description="Sila Discovery V5 DHT")
 parser.set_defaults(func=do_main)
 
 parser.add_argument("--version", action="version", version=__version__)

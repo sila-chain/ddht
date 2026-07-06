@@ -82,7 +82,7 @@ Retrieve and Modify ENR Records
 
 discv5_setENR
 -------------
-Write an ethereum node record to the database. Returns ``None`` if the node record has been successfully saved. Delegates call to ``ENRDB.set_enr``.
+Write an sila node record to the database. Returns ``None`` if the node record has been successfully saved. Delegates call to ``ENRDB.set_enr``.
 
 - Params: ``enr: ENR_REPR``
 - Returns: ``None``

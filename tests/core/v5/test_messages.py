@@ -1,7 +1,7 @@
 import inspect
 
-from eth_enr import ENR
-from eth_utils import decode_hex
+from sil_enr import ENR
+from sil_utils import decode_hex
 import pytest
 import rlp
 from rlp.sedes import big_endian_int
@@ -52,7 +52,7 @@ def test_message_encoding():
 
 
 # Official test vectors from
-# https://github.com/ethereum/devp2p/blob/master/discv5/discv5-wire-test-vectors.md
+# https://github.com/sila/devp2p/blob/master/discv5/discv5-wire-test-vectors.md
 # TODO: Add official test vectors for topic messages once they are aligned with the current
 # version of the spec
 @pytest.mark.parametrize(

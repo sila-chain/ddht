@@ -5,10 +5,10 @@ import secrets
 from typing import Any, Optional, Tuple, Type, cast
 import uuid
 
-from eth_enr import ENRAPI, ENRDatabaseAPI, IdentitySchemeAPI, OldSequenceNumber
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import ExtendedDebugLogger, ValidationError, get_extended_debug_logger
+from sil_enr import ENRAPI, ENRDatabaseAPI, IdentitySchemeAPI, OldSequenceNumber
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import ExtendedDebugLogger, ValidationError, get_extended_debug_logger
 import trio
 
 from ddht._utils import humanize_node_id

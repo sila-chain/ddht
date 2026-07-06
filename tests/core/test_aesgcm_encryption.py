@@ -1,4 +1,4 @@
-from eth_utils import ValidationError, decode_hex
+from sil_utils import ValidationError, decode_hex
 from hypothesis import given
 from hypothesis import strategies as st
 import pytest

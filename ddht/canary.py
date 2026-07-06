@@ -1,5 +1,5 @@
 from async_service import Service
-from eth_utils import get_extended_debug_logger
+from sil_utils import get_extended_debug_logger
 import trio
 
 WAKEUP_INTERVAL = 2

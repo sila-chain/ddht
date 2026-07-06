@@ -1,7 +1,7 @@
 from hashlib import sha256
 from typing import NamedTuple
 
-from eth_keys.datatypes import PrivateKey
+from sil_keys.datatypes import PrivateKey
 
 from ddht.handshake_schemes import BaseV4HandshakeScheme, HandshakeSchemeRegistry
 from ddht.typing import IDNonce

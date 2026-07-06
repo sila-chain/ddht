@@ -1,6 +1,6 @@
 import hashlib
 
-from eth_typing import NodeID
+from sil_typing import NodeID
 
 from .typing import ContentID, ContentKey
 

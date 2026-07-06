@@ -1,7 +1,7 @@
-Discovery V5 DHT
+Sila Discovery V5 DHT
 ==============================
 
-Implementation of the P2P Discoveryv5 Protocol
+Sila implementation of the P2P Discoveryv5 Protocol
 
 Contents
 --------

@@ -4,10 +4,10 @@ import secrets
 import struct
 from typing import Generic, NamedTuple, Optional, TypeVar, Union, cast
 
-from eth_enr.abc import ENRAPI
-from eth_enr.sedes import ENRSedes
-from eth_typing import NodeID
-from eth_utils.toolz import take
+from sil_enr.abc import ENRAPI
+from sil_enr.sedes import ENRSedes
+from sil_typing import NodeID
+from sil_utils.toolz import take
 import rlp
 
 from ddht.base_message import BaseMessage, EmptyMessage

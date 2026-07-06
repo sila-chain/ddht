@@ -1,9 +1,9 @@
 import logging
 
 from async_service import Service
-from eth_enr import ENRDatabaseAPI
-from eth_keys import keys
-from eth_typing import NodeID
+from sil_enr import ENRDatabaseAPI
+from sil_keys import keys
+from sil_typing import NodeID
 import trio
 
 from ddht.base_message import AnyInboundMessage, AnyOutboundMessage
@@ -44,7 +44,7 @@ class Client(Service):
         outbound_message_channels = trio.open_memory_channel[AnyOutboundMessage](0)
         inbound_message_channels = trio.open_memory_channel[AnyInboundMessage](0)
 
-        # types ignored due to https://github.com/ethereum/async-service/issues/5
+        # types ignored due to https://github.com/sila/async-service/issues/5
         datagram_sender = DatagramSender(  # type: ignore
             outbound_datagram_channels[1], sock
         )

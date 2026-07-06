@@ -1,5 +1,5 @@
-from eth_enr.tools.factories import ENRFactory
-from eth_utils import keccak
+from sil_enr.tools.factories import ENRFactory
+from sil_utils import keccak
 
 from ddht.tools.factories.discovery import (
     AuthTagPacketFactory,

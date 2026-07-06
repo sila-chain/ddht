@@ -2,8 +2,8 @@ import collections
 from typing import Any, AsyncIterator, DefaultDict, NamedTuple, Optional, Set, Type
 
 from async_generator import asynccontextmanager
-from eth_typing import NodeID
-from eth_utils import get_extended_debug_logger
+from sil_typing import NodeID
+from sil_utils import get_extended_debug_logger
 import trio
 
 from ddht.abc import SubscriptionManagerAPI

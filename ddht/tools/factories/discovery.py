@@ -1,5 +1,5 @@
-from eth_enr.identity_schemes import V4IdentityScheme
-from eth_enr.tools.factories import ENRFactory
+from sil_enr.identity_schemes import V4IdentityScheme
+from sil_enr.tools.factories import ENRFactory
 import factory
 
 from ddht.base_message import InboundMessage

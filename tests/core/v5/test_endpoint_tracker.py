@@ -1,6 +1,6 @@
 from async_service import background_trio_service
-from eth_enr import ENRDB, default_identity_scheme_registry
-from eth_enr.tools.factories import ENRFactory
+from sil_enr import ENRDB, default_identity_scheme_registry
+from sil_enr.tools.factories import ENRFactory
 import pytest
 import pytest_trio
 import trio

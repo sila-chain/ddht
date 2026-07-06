@@ -1,5 +1,5 @@
-from eth_keys.constants import SECPK1_N
-from eth_utils import int_to_big_endian
+from sil_keys.constants import SECPK1_N
+from sil_utils import int_to_big_endian
 from hypothesis import strategies as st
 
 from ddht.constants import AES128_KEY_SIZE

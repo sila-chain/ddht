@@ -7,8 +7,8 @@ import pathlib
 from typing import Any, Dict, Generic, List, Mapping, Tuple, TypeVar, cast
 
 from async_service import Service
-from eth_utils import ValidationError, is_list_like
-from eth_utils.toolz import merge
+from sil_utils import ValidationError, is_list_like
+from sil_utils.toolz import merge
 import trio
 
 from ddht.abc import RPCHandlerAPI, RPCRequest, RPCResponse

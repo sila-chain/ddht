@@ -2,5 +2,5 @@ ddht
 ddht
 ddht
 ddht
-Discovery V5 DHT
-Implementation of the P2P Discoveryv5 Protocol
+Sila Discovery V5 DHT
+Sila implementation of the P2P Discoveryv5 Protocol

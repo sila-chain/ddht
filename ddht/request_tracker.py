@@ -2,7 +2,7 @@ from contextlib import contextmanager
 import secrets
 from typing import Iterator, Optional, Set, Tuple
 
-from eth_typing import NodeID
+from sil_typing import NodeID
 
 from ddht.abc import RequestTrackerAPI
 

@@ -1,6 +1,6 @@
 from typing import Any, Callable, Tuple
 
-from eth_utils import decode_hex, encode_hex
+from sil_utils import decode_hex, encode_hex
 
 try:
     import web3  # noqa: F401
@@ -8,7 +8,7 @@ except ImportError:
     raise ImportError("The web3.py library is required")
 
 
-from eth_typing import HexStr
+from sil_typing import HexStr
 from web3.method import Method
 from web3.module import Module
 from web3.types import RPCEndpoint
@@ -28,7 +28,7 @@ class RPC:
 
 #
 # Mungers
-# See: https://github.com/ethereum/web3.py/blob/002151020cecd826a694ded2fdc10cc70e73e636/web3/method.py#L77  # noqa: E501
+# See: https://github.com/sila/web3.py/blob/002151020cecd826a694ded2fdc10cc70e73e636/web3/method.py#L77  # noqa: E501
 #
 def content_key_munger(module: Any, content_key: ContentKey,) -> Tuple[HexStr]:
     """

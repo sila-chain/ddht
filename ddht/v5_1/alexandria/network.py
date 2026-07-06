@@ -10,11 +10,11 @@ from typing import (
 
 from async_generator import asynccontextmanager
 from async_service import Service, background_trio_service
-from eth_enr import ENRAPI, ENRManagerAPI, QueryableENRDatabaseAPI
-from eth_enr.exceptions import OldSequenceNumber
-from eth_typing import NodeID
-from eth_utils import ValidationError, get_extended_debug_logger
-from eth_utils.toolz import cons, first
+from sil_enr import ENRAPI, ENRManagerAPI, QueryableENRDatabaseAPI
+from sil_enr.exceptions import OldSequenceNumber
+from sil_typing import NodeID
+from sil_utils import ValidationError, get_extended_debug_logger
+from sil_utils.toolz import cons, first
 from lru import LRU
 import trio
 

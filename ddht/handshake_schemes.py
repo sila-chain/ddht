@@ -5,12 +5,12 @@ import coincurve
 from cryptography.hazmat.backends import default_backend as cryptography_default_backend
 from cryptography.hazmat.primitives.hashes import SHA256
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from eth_enr.identity_schemes import V4IdentityScheme
-from eth_keys.datatypes import NonRecoverableSignature, PrivateKey, PublicKey
-from eth_keys.exceptions import BadSignature
-from eth_keys.exceptions import ValidationError as EthKeysValidationError
-from eth_typing import NodeID
-from eth_utils import ValidationError, encode_hex
+from sil_enr.identity_schemes import V4IdentityScheme
+from sil_keys.datatypes import NonRecoverableSignature, PrivateKey, PublicKey
+from sil_keys.exceptions import BadSignature
+from sil_keys.exceptions import ValidationError as SilKeysValidationError
+from sil_typing import NodeID
+from sil_utils import ValidationError, encode_hex
 
 from ddht.abc import HandshakeSchemeAPI, HandshakeSchemeRegistryAPI, TSignatureInputs
 from ddht.constants import AES128_KEY_SIZE, HKDF_INFO
@@ -52,10 +52,10 @@ def ecdh_agree(private_key: bytes, public_key: bytes) -> bytes:
     # We cannot use `cryptography.hazmat.primitives.asymmetric.ec.ECDH only gives us the x
     # component of the shared secret point, but we need both x and y.
     if len(public_key) == 33:
-        public_key_eth_keys = PublicKey.from_compressed_bytes(public_key)
+        public_key_sil_keys = PublicKey.from_compressed_bytes(public_key)
     else:
-        public_key_eth_keys = PublicKey(public_key)
-    public_key_compressed = public_key_eth_keys.to_compressed_bytes()
+        public_key_sil_keys = PublicKey(public_key)
+    public_key_compressed = public_key_sil_keys.to_compressed_bytes()
     public_key_coincurve = coincurve.keys.PublicKey(public_key_compressed)
     secret_coincurve = public_key_coincurve.multiply(private_key)
     return secret_coincurve.format()  # type: ignore
@@ -143,7 +143,7 @@ class BaseV4HandshakeScheme(HandshakeSchemeAPI[TSignatureInputs]):
     def validate_compressed_public_key(cls, public_key: bytes) -> None:
         try:
             PublicKey.from_compressed_bytes(public_key)
-        except (EthKeysValidationError, ValueError) as error:
+        except (SilKeysValidationError, ValueError) as error:
             raise ValidationError(
                 f"Public key {encode_hex(public_key)} is invalid compressed public key: {error}"
             ) from error
@@ -152,7 +152,7 @@ class BaseV4HandshakeScheme(HandshakeSchemeAPI[TSignatureInputs]):
     def validate_uncompressed_public_key(cls, public_key: bytes) -> None:
         try:
             PublicKey(public_key)
-        except EthKeysValidationError as error:
+        except SilKeysValidationError as error:
             raise ValidationError(
                 f"Public key {encode_hex(public_key)} is invalid uncompressed public key: {error}"
             ) from error

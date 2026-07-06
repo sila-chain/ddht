@@ -2,7 +2,7 @@ import secrets
 from typing import AsyncIterator, List, Optional
 
 from async_generator import asynccontextmanager
-from eth_utils import int_to_big_endian
+from sil_utils import int_to_big_endian
 import trio
 
 from ddht.base_message import AnyInboundMessage, AnyOutboundMessage, BaseMessage

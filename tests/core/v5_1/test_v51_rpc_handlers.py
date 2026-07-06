@@ -6,9 +6,9 @@ from socket import inet_ntoa
 import sqlite3
 
 from async_service import background_trio_service
-from eth_enr import ENR, ENRManager, OldSequenceNumber, QueryableENRDB
-from eth_enr.tools.factories import ENRFactory
-from eth_utils import decode_hex, encode_hex
+from sil_enr import ENR, ENRManager, OldSequenceNumber, QueryableENRDB
+from sil_enr.tools.factories import ENRFactory
+from sil_utils import decode_hex, encode_hex
 import pytest
 import trio
 from web3 import IPCProvider, Web3
@@ -552,10 +552,10 @@ async def test_v51_rpc_sendFindNodes(make_request, bob_node_id_param, bob, bob_n
             "discv5_sendFindNodes", [bob_node_id_param, 0]
         )
         with trio.fail_after(2):
-            first_receipt = await subscription.receive()
+            first_recsipt = await subscription.receive()
 
-        assert encode_hex(first_receipt.message.request_id) == single_response
-        assert first_receipt.message.distances == (0,)
+        assert encode_hex(first_recsipt.message.request_id) == single_response
+        assert first_recsipt.message.distances == (0,)
 
         # request with multiple distances
         multiple_response = await make_request(
@@ -563,9 +563,9 @@ async def test_v51_rpc_sendFindNodes(make_request, bob_node_id_param, bob, bob_n
         )
 
         with trio.fail_after(2):
-            second_receipt = await subscription.receive()
-        assert encode_hex(second_receipt.message.request_id) == multiple_response
-        assert second_receipt.message.distances == tuple(distances)
+            second_recsipt = await subscription.receive()
+        assert encode_hex(second_recsipt.message.request_id) == multiple_response
+        assert second_recsipt.message.distances == tuple(distances)
 
 
 @pytest.mark.trio
@@ -582,10 +582,10 @@ async def test_v51_rpc_sendFindNodes_web3(bob_node_id_param_w3, bob, bob_network
             w3.discv5.send_find_nodes, bob_node_id_param_w3, 0
         )
         with trio.fail_after(2):
-            first_receipt = await subscription.receive()
+            first_recsipt = await subscription.receive()
 
-        assert encode_hex(first_receipt.message.request_id) == first_response.value
-        assert first_receipt.message.distances == (0,)
+        assert encode_hex(first_recsipt.message.request_id) == first_response.value
+        assert first_recsipt.message.distances == (0,)
 
         # request with multiple distances
         second_response = await trio.to_thread.run_sync(
@@ -593,9 +593,9 @@ async def test_v51_rpc_sendFindNodes_web3(bob_node_id_param_w3, bob, bob_network
         )
 
         with trio.fail_after(2):
-            second_receipt = await subscription.receive()
-        assert encode_hex(second_receipt.message.request_id) == second_response.value
-        assert second_receipt.message.distances == tuple(distances)
+            second_recsipt = await subscription.receive()
+        assert encode_hex(second_recsipt.message.request_id) == second_response.value
+        assert second_recsipt.message.distances == tuple(distances)
 
 
 @pytest.mark.trio
@@ -621,10 +621,10 @@ async def test_v51_rpc_sendFoundNodes(
             "discv5_sendFoundNodes", [bob_node_id_param, (single_enr,), request_id]
         )
         with trio.fail_after(2):
-            first_receipt = await subscription.receive()
+            first_recsipt = await subscription.receive()
 
-        assert first_receipt.message.total == first_response
-        assert encode_hex(first_receipt.message.request_id) == request_id
+        assert first_recsipt.message.total == first_response
+        assert encode_hex(first_recsipt.message.request_id) == request_id
 
         # request with multiple enrs
         second_response = await make_request(
@@ -632,10 +632,10 @@ async def test_v51_rpc_sendFoundNodes(
         )
 
         with trio.fail_after(2):
-            second_receipt = await subscription.receive()
+            second_recsipt = await subscription.receive()
 
-        assert second_receipt.message.total == second_response
-        assert encode_hex(second_receipt.message.request_id) == request_id
+        assert second_recsipt.message.total == second_response
+        assert encode_hex(second_recsipt.message.request_id) == request_id
 
 
 @pytest.mark.trio
@@ -660,10 +660,10 @@ async def test_v51_rpc_sendFoundNodes_web3(bob_node_id_param_w3, bob, bob_networ
             w3.discv5.send_found_nodes, bob_node_id_param_w3, (single_enr,), request_id
         )
         with trio.fail_after(2):
-            first_receipt = await subscription.receive()
+            first_recsipt = await subscription.receive()
 
-        assert first_receipt.message.total == first_response.value
-        assert encode_hex(first_receipt.message.request_id) == request_id
+        assert first_recsipt.message.total == first_response.value
+        assert encode_hex(first_recsipt.message.request_id) == request_id
 
         # request with multiple enrs
         second_response = await trio.to_thread.run_sync(
@@ -671,10 +671,10 @@ async def test_v51_rpc_sendFoundNodes_web3(bob_node_id_param_w3, bob, bob_networ
         )
 
         with trio.fail_after(2):
-            second_receipt = await subscription.receive()
+            second_recsipt = await subscription.receive()
 
-        assert second_receipt.message.total == second_response.value
-        assert encode_hex(second_receipt.message.request_id) == request_id
+        assert second_recsipt.message.total == second_response.value
+        assert encode_hex(second_recsipt.message.request_id) == request_id
 
 
 @pytest.mark.trio
@@ -686,9 +686,9 @@ async def test_v51_rpc_sendTalkRequest(make_request, bob_node_id_param, bob_netw
             "discv5_sendTalkRequest", [bob_node_id_param, "0x1234", "0x1234"]
         )
         with trio.fail_after(2):
-            receipt = await subscription.receive()
+            recsipt = await subscription.receive()
 
-        assert encode_hex(receipt.request_id) == response
+        assert encode_hex(recsipt.request_id) == response
 
 
 @pytest.mark.trio
@@ -702,9 +702,9 @@ async def test_v51_rpc_sendTalkRequest_web3(
             w3.discv5.send_talk_request, bob_node_id_param_w3, "0x1234", "0x1234",
         )
         with trio.fail_after(2):
-            receipt = await subscription.receive()
+            recsipt = await subscription.receive()
 
-        assert encode_hex(receipt.request_id) == response.value
+        assert encode_hex(recsipt.request_id) == response.value
 
 
 @pytest.mark.trio
@@ -716,10 +716,10 @@ async def test_v51_rpc_sendTalkResponse(make_request, bob_node_id_param, bob_net
             "discv5_sendTalkResponse", [bob_node_id_param, "0x1234", "0x1234"]
         )
         with trio.fail_after(2):
-            receipt = await subscription.receive()
+            recsipt = await subscription.receive()
 
         assert response is None
-        assert encode_hex(receipt.request_id) == "0x1234"
+        assert encode_hex(recsipt.request_id) == "0x1234"
 
 
 @pytest.mark.trio
@@ -733,10 +733,10 @@ async def test_v51_rpc_sendTalkResponse_web3(
             w3.discv5.send_talk_response, bob_node_id_param_w3, "0x1234", "0x1234",
         )
         with trio.fail_after(2):
-            receipt = await subscription.receive()
+            recsipt = await subscription.receive()
 
         assert response is None
-        assert encode_hex(receipt.request_id) == "0x1234"
+        assert encode_hex(recsipt.request_id) == "0x1234"
 
 
 @pytest.mark.trio

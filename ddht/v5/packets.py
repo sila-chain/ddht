@@ -2,10 +2,10 @@ import hashlib
 import secrets
 from typing import Callable, NamedTuple, Optional, Tuple, Union, cast
 
-from eth_enr import ENR
-from eth_enr.abc import ENRAPI
-from eth_typing import Hash32, NodeID
-from eth_utils import (
+from sil_enr import ENR
+from sil_enr.abc import ENRAPI
+from sil_typing import Hash32, NodeID
+from sil_utils import (
     ValidationError,
     big_endian_to_int,
     encode_hex,

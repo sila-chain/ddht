@@ -1,9 +1,9 @@
 import sqlite3
 
-from eth_enr import ENRManager, QueryableENRDB, default_identity_scheme_registry
-from eth_enr.exceptions import OldSequenceNumber
-from eth_keys import keys
-from eth_utils import encode_hex
+from sil_enr import ENRManager, QueryableENRDB, default_identity_scheme_registry
+from sil_enr.exceptions import OldSequenceNumber
+from sil_keys import keys
+from sil_utils import encode_hex
 import trio
 
 from ddht._utils import generate_node_key_file, read_node_key_file

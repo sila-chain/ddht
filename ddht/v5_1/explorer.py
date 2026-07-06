@@ -4,10 +4,10 @@ from typing import AsyncIterator, Iterator, Tuple
 
 from async_generator import asynccontextmanager
 from async_service import Service
-from eth_enr import ENRAPI, OldSequenceNumber
-from eth_typing import NodeID
-from eth_utils import ValidationError, get_extended_debug_logger
-from eth_utils.toolz import cons, first, partition_all, sliding_window
+from sil_enr import ENRAPI, OldSequenceNumber
+from sil_typing import NodeID
+from sil_utils import ValidationError, get_extended_debug_logger
+from sil_utils.toolz import cons, first, partition_all, sliding_window
 import trio
 
 from ddht._utils import caboose, every, reduce_enrs

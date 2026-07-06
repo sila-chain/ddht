@@ -1,4 +1,4 @@
-from eth_utils import ValidationError, decode_hex
+from sil_utils import ValidationError, decode_hex
 from hypothesis import given
 from hypothesis import strategies as st
 import pytest
@@ -260,7 +260,7 @@ def test_packet_decoding(packet):
     assert decoded_packet == packet
 
 
-# official test vectors from the ethereum/devp2p repository
+# official test vectors from the sila/devp2p repository
 @pytest.mark.parametrize(
     ["prep_function", "params", "encoded"],
     [

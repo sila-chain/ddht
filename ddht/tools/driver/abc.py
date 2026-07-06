@@ -1,9 +1,9 @@
 from abc import ABC, abstractmethod
 from typing import AsyncContextManager, Collection, NamedTuple, Optional, Tuple
 
-from eth_enr import ENRAPI, QueryableENRDatabaseAPI
-from eth_keys import keys
-from eth_typing import NodeID
+from sil_enr import ENRAPI, QueryableENRDatabaseAPI
+from sil_keys import keys
+from sil_typing import NodeID
 
 from ddht.base_message import AnyInboundMessage, BaseMessage
 from ddht.endpoint import Endpoint

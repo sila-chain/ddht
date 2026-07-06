@@ -1,9 +1,9 @@
 import ipaddress
 from typing import Any, Collection, Iterable, List, Optional, Tuple
 
-from eth_enr import ENR, ENRAPI
-from eth_typing import HexStr, NodeID
-from eth_utils import (
+from sil_enr import ENR, ENRAPI
+from sil_typing import HexStr, NodeID
+from sil_utils import (
     ValidationError,
     decode_hex,
     is_hex,

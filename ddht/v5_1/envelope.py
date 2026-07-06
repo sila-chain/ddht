@@ -1,8 +1,8 @@
 from typing import NamedTuple
 
 from async_service import Service
-from eth_typing import NodeID
-from eth_utils import ValidationError, get_extended_debug_logger
+from sil_typing import NodeID
+from sil_utils import ValidationError, get_extended_debug_logger
 import trio
 from trio.abc import ReceiveChannel, SendChannel
 

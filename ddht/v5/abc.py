@@ -10,8 +10,8 @@ from typing import (
     TypeVar,
 )
 
-from eth_enr import ENRAPI, IdentitySchemeAPI
-from eth_typing import NodeID
+from sil_enr import ENRAPI, IdentitySchemeAPI
+from sil_typing import NodeID
 
 from ddht.abc import HandshakeSchemeAPI
 from ddht.base_message import (

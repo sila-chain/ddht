@@ -1,7 +1,7 @@
 import secrets
 from typing import NamedTuple, Optional
 
-from eth_typing import NodeID
+from sil_typing import NodeID
 import factory
 import trio
 

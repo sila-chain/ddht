@@ -3,10 +3,10 @@ import contextlib
 import logging
 from typing import Iterator, Set, Tuple
 
-from eth_enr import ENRAPI, ENRDB, ENRManager, default_identity_scheme_registry
-from eth_enr.exceptions import OldSequenceNumber
-from eth_typing import NodeID
-from eth_utils import encode_hex
+from sil_enr import ENRAPI, ENRDB, ENRManager, default_identity_scheme_registry
+from sil_enr.exceptions import OldSequenceNumber
+from sil_typing import NodeID
+from sil_utils import encode_hex
 import trio
 
 from ddht.app import BaseApplication

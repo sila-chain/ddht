@@ -13,10 +13,10 @@ from typing import (
 
 from async_generator import asynccontextmanager
 from async_service import Service, background_trio_service
-from eth_enr import ENRAPI, ENRManager, QueryableENRDatabaseAPI
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import ValidationError
+from sil_enr import ENRAPI, ENRManager, QueryableENRDatabaseAPI
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import ValidationError
 import trio
 
 from ddht.base_message import AnyInboundMessage, AnyOutboundMessage, InboundMessage

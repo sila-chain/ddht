@@ -2,9 +2,9 @@ import logging
 from typing import Dict, List, NamedTuple, Optional
 
 from async_service import LifecycleError, Service, TrioManager
-from eth_enr.abc import ENRAPI, ENRDatabaseAPI
-from eth_typing import NodeID
-from eth_utils import ValidationError, encode_hex
+from sil_enr.abc import ENRAPI, ENRDatabaseAPI
+from sil_typing import NodeID
+from sil_utils import ValidationError, encode_hex
 import trio
 from trio.abc import ReceiveChannel, SendChannel
 

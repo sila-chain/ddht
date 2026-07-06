@@ -1,5 +1,5 @@
-from eth_enr import ENR
-from eth_keys.datatypes import PrivateKey
+from sil_enr import ENR
+from sil_keys.datatypes import PrivateKey
 from hypothesis import given
 import pytest
 

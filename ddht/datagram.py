@@ -2,7 +2,7 @@ from socket import inet_aton, inet_ntoa
 from typing import NamedTuple
 
 from async_service import ManagerAPI, as_service
-from eth_utils import get_extended_debug_logger
+from sil_utils import get_extended_debug_logger
 import trio
 from trio.abc import ReceiveChannel, SendChannel
 from trio.socket import SocketType

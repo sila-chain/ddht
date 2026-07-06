@@ -1,6 +1,6 @@
 import sqlite3
 
-from eth_utils import is_text, to_bytes, to_int
+from sil_utils import is_text, to_bytes, to_int
 from hypothesis import given
 from hypothesis import strategies as st
 from lru import LRU

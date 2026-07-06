@@ -1,10 +1,10 @@
 from typing import Any, Iterable, Iterator, Mapping, Optional, Tuple, TypedDict, Union
 
-from eth_enr import ENRAPI
-from eth_enr.abc import ENRManagerAPI
-from eth_enr.typing import ENR_KV
-from eth_typing import HexStr
-from eth_utils import (
+from sil_enr import ENRAPI
+from sil_enr.abc import ENRManagerAPI
+from sil_enr.typing import ENR_KV
+from sil_typing import HexStr
+from sil_utils import (
     encode_hex,
     is_hex,
     is_integer,

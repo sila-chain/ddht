@@ -1,6 +1,6 @@
 from typing import cast
 
-from eth_enr.sedes import ENRSedes
+from sil_enr.sedes import ENRSedes
 import rlp
 from rlp.sedes import Binary, CountableList, big_endian_int, binary
 

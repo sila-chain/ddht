@@ -1,9 +1,9 @@
 from typing import List, Set
 
 from async_service import Service
-from eth_enr import ENRAPI
-from eth_typing import NodeID
-from eth_utils import get_extended_debug_logger
+from sil_enr import ENRAPI
+from sil_typing import NodeID
+from sil_utils import get_extended_debug_logger
 import trio
 
 from ddht._utils import reduce_enrs

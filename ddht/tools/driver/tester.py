@@ -5,9 +5,9 @@ from typing import AsyncIterator, Collection, Dict, NamedTuple, Optional, Set, T
 
 from async_generator import asynccontextmanager
 from async_service import background_trio_service
-from eth_enr import ENRAPI, OldSequenceNumber, QueryableENRDatabaseAPI, QueryableENRDB
-from eth_keys import keys
-from eth_typing import NodeID
+from sil_enr import ENRAPI, OldSequenceNumber, QueryableENRDatabaseAPI, QueryableENRDB
+from sil_keys import keys
+from sil_typing import NodeID
 import trio
 
 from ddht._utils import humanize_node_id

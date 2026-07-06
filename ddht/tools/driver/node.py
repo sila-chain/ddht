@@ -2,12 +2,12 @@ from typing import AsyncIterator, Collection, Optional
 
 from async_generator import asynccontextmanager
 from async_service import background_trio_service
-from eth_enr import ENRAPI, QueryableENRDatabaseAPI
-from eth_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
-from eth_enr.tools.factories import ENRFactory
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import humanize_hash
+from sil_enr import ENRAPI, QueryableENRDatabaseAPI
+from sil_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
+from sil_enr.tools.factories import ENRFactory
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import humanize_hash
 
 from ddht.endpoint import Endpoint
 from ddht.tools.driver._utils import NamedLock

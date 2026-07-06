@@ -1,4 +1,4 @@
-from eth_enr import ENR
+from sil_enr import ENR
 import pytest
 
 from ddht.v5.constants import DEFAULT_BOOTNODES

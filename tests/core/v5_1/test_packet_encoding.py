@@ -1,4 +1,4 @@
-from eth_enr.tools.factories import ENRFactory
+from sil_enr.tools.factories import ENRFactory
 import pytest
 
 from ddht.v5_1.messages import PingMessage

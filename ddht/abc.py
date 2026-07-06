@@ -23,8 +23,8 @@ from typing import (
 )
 
 from async_service import ServiceAPI
-from eth_enr.abc import IdentitySchemeAPI
-from eth_typing import NodeID
+from sil_enr.abc import IdentitySchemeAPI
+from sil_typing import NodeID
 import trio
 
 from ddht.base_message import AnyInboundMessage, BaseMessage, InboundMessage, TMessage

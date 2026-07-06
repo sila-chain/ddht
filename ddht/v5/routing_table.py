@@ -3,8 +3,8 @@ import logging
 import secrets
 from typing import Any, Collection, Deque, Iterator
 
-from eth_typing import NodeID
-from eth_utils import encode_hex
+from sil_typing import NodeID
+from sil_utils import encode_hex
 
 
 class FlatRoutingTable(Collection[NodeID]):

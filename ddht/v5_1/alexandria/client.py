@@ -14,10 +14,10 @@ from typing import (
 
 from async_generator import asynccontextmanager
 from async_service import Service
-from eth_enr import ENRAPI
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import ValidationError, get_extended_debug_logger
+from sil_enr import ENRAPI
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import ValidationError, get_extended_debug_logger
 import rlp
 import trio
 

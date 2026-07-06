@@ -1,8 +1,8 @@
 from dataclasses import dataclass
 from typing import Any, Generic, Optional, TypeVar
 
-from eth_typing import NodeID
-from eth_utils import int_to_big_endian
+from sil_typing import NodeID
+from sil_utils import int_to_big_endian
 import rlp
 
 from ddht.endpoint import Endpoint

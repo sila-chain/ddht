@@ -3,7 +3,7 @@ from typing import AsyncContextManager, AsyncIterator, Collection, Optional, Tup
 
 from async_generator import asynccontextmanager
 from async_service import background_trio_service
-from eth_enr import ENRAPI
+from sil_enr import ENRAPI
 
 from ddht._utils import asyncnullcontext
 from ddht.tools.driver._utils import NamedLock

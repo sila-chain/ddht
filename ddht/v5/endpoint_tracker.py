@@ -2,11 +2,11 @@ import logging
 from typing import NamedTuple
 
 from async_service import Service
-from eth_enr import ENRDatabaseAPI, IdentitySchemeRegistryAPI, UnsignedENR
-from eth_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
-from eth_typing import NodeID
-from eth_utils import encode_hex
-from eth_utils.toolz import merge
+from sil_enr import ENRDatabaseAPI, IdentitySchemeRegistryAPI, UnsignedENR
+from sil_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
+from sil_typing import NodeID
+from sil_utils import encode_hex
+from sil_utils.toolz import merge
 from trio.abc import ReceiveChannel
 
 from ddht.endpoint import Endpoint

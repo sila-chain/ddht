@@ -1,7 +1,7 @@
 from typing import AsyncIterator, Set
 
 from async_generator import asynccontextmanager
-from eth_utils import get_extended_debug_logger
+from sil_utils import get_extended_debug_logger
 import trio
 
 from ddht.abc import EventAPI, TEventPayload

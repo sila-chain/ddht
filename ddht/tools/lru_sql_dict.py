@@ -12,7 +12,7 @@ from typing import (
     ValuesView,
 )
 
-from eth_utils.toolz import first
+from sil_utils.toolz import first
 
 #
 # SQL Schema

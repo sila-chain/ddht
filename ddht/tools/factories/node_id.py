@@ -1,8 +1,8 @@
 from typing import Tuple
 
-from eth_typing import NodeID
-from eth_utils import big_endian_to_int, int_to_big_endian
-from eth_utils.toolz import reduce
+from sil_typing import NodeID
+from sil_utils import big_endian_to_int, int_to_big_endian
+from sil_utils.toolz import reduce
 import factory
 
 

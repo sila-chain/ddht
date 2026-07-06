@@ -19,8 +19,8 @@ from typing import (
     cast,
 )
 
-from eth_typing import NodeID
-from eth_utils import big_endian_to_int, encode_hex, get_extended_debug_logger
+from sil_typing import NodeID
+from sil_utils import big_endian_to_int, encode_hex, get_extended_debug_logger
 
 from ddht.abc import AddressAPI, RoutingTableAPI, TAddress
 from ddht.constants import NUM_ROUTING_TABLE_BUCKETS

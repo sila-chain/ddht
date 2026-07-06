@@ -1,8 +1,8 @@
 from contextlib import AsyncExitStack
 import itertools
 
-from eth_enr.tools.factories import ENRFactory
-from eth_utils import ValidationError
+from sil_enr.tools.factories import ENRFactory
+from sil_utils import ValidationError
 from hypothesis import given, settings
 from hypothesis import strategies as st
 import pytest

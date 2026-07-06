@@ -1,8 +1,8 @@
 from socket import inet_ntoa
 from typing import NamedTuple
 
-from eth_enr import ENRAPI
-from eth_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
+from sil_enr import ENRAPI
+from sil_enr.constants import IP_V4_ADDRESS_ENR_KEY, UDP_PORT_ENR_KEY
 
 from ddht.exceptions import MissingEndpointFields
 

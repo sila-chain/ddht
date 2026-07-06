@@ -4,10 +4,10 @@ import pathlib
 import tempfile
 from typing import Optional, Sequence, Tuple, TypedDict
 
-from eth_enr import ENR
-from eth_enr.abc import ENRAPI
-from eth_keys import keys
-from eth_utils import decode_hex
+from sil_enr import ENR
+from sil_enr.abc import ENRAPI
+from sil_keys import keys
+from sil_utils import decode_hex
 
 from ddht._utils import get_open_port
 from ddht.constants import DEFAULT_PORT, ProtocolVersion

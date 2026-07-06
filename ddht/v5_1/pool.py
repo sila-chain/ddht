@@ -3,9 +3,9 @@ import logging
 from typing import DefaultDict, Dict, Set, Tuple
 import uuid
 
-from eth_enr import ENRDatabaseAPI
-from eth_keys import keys
-from eth_typing import NodeID
+from sil_enr import ENRDatabaseAPI
+from sil_keys import keys
+from sil_typing import NodeID
 from lru import LRU
 import trio
 

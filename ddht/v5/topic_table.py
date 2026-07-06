@@ -3,8 +3,8 @@ import math
 import operator
 from typing import DefaultDict, Deque, NamedTuple, Tuple
 
-from eth_enr.abc import ENRAPI
-from eth_utils import encode_hex, toolz
+from sil_enr.abc import ENRAPI
+from sil_utils import encode_hex, toolz
 
 from ddht.v5.typing import Topic
 

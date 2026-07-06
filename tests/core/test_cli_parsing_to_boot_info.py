@@ -1,7 +1,7 @@
 import ipaddress
 import pathlib
 
-from eth_keys import keys
+from sil_keys import keys
 import pytest
 
 from ddht.boot_info import BootInfo

@@ -1,15 +1,15 @@
 import argparse
 import sqlite3
 
-from eth_enr import (
+from sil_enr import (
     ENRManager,
     QueryableENRDatabaseAPI,
     QueryableENRDB,
     default_identity_scheme_registry,
 )
-from eth_keys import keys
-from eth_utils import encode_hex
-from eth_utils.toolz import merge
+from sil_keys import keys
+from sil_utils import encode_hex
+from sil_utils.toolz import merge
 import trio
 
 from ddht._utils import generate_node_key_file, read_node_key_file

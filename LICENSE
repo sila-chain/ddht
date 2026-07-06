@@ -1,6 +1,17 @@
-The MIT License (MIT)
+Sila License
 
-Copyright (c) 2020 The Ethereum Foundation
+Copyright (c) 2026 Sila Foundation.
+Licensed under the Sila License.
+
+Preserved upstream notice
+
+This Sila repository is based on upstream Sila Discovery V5 DHT material originally
+distributed under the MIT License by Sila Foundation. The original MIT
+notice is preserved below for legal traceability and auditability.
+
+Sila License
+
+Copyright (c) 2026 Sila Foundation
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

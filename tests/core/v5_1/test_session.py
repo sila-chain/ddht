@@ -1,6 +1,6 @@
 import secrets
 
-from eth_utils import int_to_big_endian
+from sil_utils import int_to_big_endian
 import pytest
 from rlp.exceptions import DecodingError, DeserializationError
 from rlp.sedes import binary
@@ -41,7 +41,7 @@ async def test_session_handshake_process_steps(driver):
     assert driver.recipient.session.is_during_handshake
     assert driver.recipient.session.remote_node_id == initiator.node_id
 
-    # let the receipient respond with the `WhoAreYouPacket`
+    # let the recsipient respond with the `WhoAreYouPacket`
     who_are_you = await driver.transmit_one(driver.recipient)
     assert who_are_you.packet.is_who_are_you
 

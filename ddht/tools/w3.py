@@ -12,7 +12,7 @@ from typing import (
     Union,
 )
 
-from eth_utils import add_0x_prefix, decode_hex, encode_hex, remove_0x_prefix
+from sil_utils import add_0x_prefix, decode_hex, encode_hex, remove_0x_prefix
 
 try:
     import web3  # noqa: F401
@@ -20,9 +20,9 @@ except ImportError:
     raise ImportError("The web3.py library is required")
 
 
-from eth_enr import ENR, ENRAPI
-from eth_enr.typing import ENR_KV
-from eth_typing import HexStr, NodeID
+from sil_enr import ENR, ENRAPI
+from sil_enr.typing import ENR_KV
+from sil_typing import HexStr, NodeID
 from mypy_extensions import VarArg
 from web3.method import Method
 from web3.module import Module
@@ -218,7 +218,7 @@ def normalize_node_id_identifier(identifier: NodeIDIdentifier) -> str:
 
 #
 # Mungers
-# See: https://github.com/ethereum/web3.py/blob/002151020cecd826a694ded2fdc10cc70e73e636/web3/method.py#L77  # noqa: E501
+# See: https://github.com/sila/web3.py/blob/002151020cecd826a694ded2fdc10cc70e73e636/web3/method.py#L77  # noqa: E501
 #
 
 

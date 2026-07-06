@@ -2,7 +2,7 @@ import contextlib
 import sqlite3
 from typing import Any, ContextManager, Iterable, Iterator, Optional, Set, Tuple
 
-from eth_typing import NodeID
+from sil_typing import NodeID
 
 from ddht.v5_1.alexandria.abc import ContentStorageAPI
 from ddht.v5_1.alexandria.content import content_key_to_content_id

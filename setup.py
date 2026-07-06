@@ -33,7 +33,7 @@ extras_require = {
     ],
     "web3": ["web3>=5.19.0,<6"],
     "alexandria": [
-        "pyethash>=0.1.27,<1.0.0",
+        "pysilhash>=0.1.27,<1.0.0",
         "ssz>=0.2.4,<0.3",
     ],
     "benchmark": [
@@ -57,26 +57,26 @@ with open("./README.md") as readme:
 
 
 setup(
-    name="ddht",
+    name="sila-ddht",
     # *IMPORTANT*: Don't manually change the version here. Use `make bump`, as described in readme
     version="0.1.0-alpha.2",
-    description="""ddht: Implementation of the P2P Discoveryv5 Protocol""",
+    description="""ddht: Sila implementation of the P2P Discoveryv5 Protocol""",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    author="The Ethereum Foundation",
-    author_email="snakecharmers@ethereum.org",
-    url="https://github.com/ethereum/ddht",
+    author="Sila Foundation",
+    author_email="sila@sila.org",
+    url="https://github.com/sila/ddht",
     include_package_data=True,
     install_requires=[
         "async-service>=0.1.0a9,<0.2",
         "cached-property>=1.5.1,<2",
         "coincurve>=15.0.0,<16.0.0",
         "cryptography>=3.0,<3.2",
-        "eth-enr>=0.4.1,<0.5",
-        "eth-hash[pycryptodome]>=0.1.4,<1",
-        "eth-keys>=0.3.3,<0.4.0",
-        "eth-typing>=2.2.2,<3",
-        "eth-utils>=1.8.4,<2",
+        "sil-enr>=0.4.1,<0.5",
+        "sil-hash[pycryptodome]>=0.1.4,<1",
+        "sil-keys>=0.3.3,<0.4.0",
+        "sil-typing>=2.2.2,<3",
+        "sil-utils>=1.8.4,<2",
         "lru-dict>=1.1.6,<2.0",
         # TODO: unpin once the dependency problems are resolved
         "rlp==2.0.0a1",
@@ -87,17 +87,17 @@ setup(
     python_requires=">=3.8, <4",
     extras_require=extras_require,
     py_modules=["ddht"],
-    license="MIT",
+    license="Sila License",
     zip_safe=False,
-    keywords="ethereum",
+    keywords="sila",
     packages=find_packages(exclude=["tests", "tests.*"]),
     classifiers=[
         "Development Status :: 3 - Alpha",
         "Intended Audience :: Developers",
-        "License :: OSI Approved :: MIT License",
+        "License :: Other/Proprietary License",
         "Natural Language :: English",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.8",
     ],
-    entry_points={"console_scripts": ["ddht=ddht._boot:_boot"]},
+    entry_points={"console_scripts": ["sila-ddht=ddht._boot:_boot"]},
 )

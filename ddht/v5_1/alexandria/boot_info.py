@@ -3,8 +3,8 @@ from dataclasses import dataclass
 import pathlib
 from typing import Literal, Optional, Sequence, Tuple, TypedDict, Union
 
-from eth_enr import ENR
-from eth_enr.abc import ENRAPI
+from sil_enr import ENR
+from sil_enr.abc import ENRAPI
 
 from ddht.v5_1.alexandria.constants import (
     DEFAULT_BOOTNODES,

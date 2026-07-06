@@ -3,9 +3,9 @@ from typing import AsyncContextManager, AsyncIterator, Optional, Set, Tuple, Typ
 
 from async_generator import asynccontextmanager
 from async_service import Service
-from eth_enr import ENRDatabaseAPI
-from eth_typing import NodeID
-from eth_utils import get_extended_debug_logger
+from sil_enr import ENRDatabaseAPI
+from sil_typing import NodeID
+from sil_utils import get_extended_debug_logger
 import trio
 
 from ddht._utils import humanize_node_id

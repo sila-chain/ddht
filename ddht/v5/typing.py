@@ -1,7 +1,7 @@
 from typing import TYPE_CHECKING, NamedTuple, NewType, Optional
 
-from eth_enr.abc import ENRAPI
-from eth_typing import Hash32
+from sil_enr.abc import ENRAPI
+from sil_typing import Hash32
 
 from ddht.base_message import BaseMessage
 from ddht.typing import SessionKeys

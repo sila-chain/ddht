@@ -26,11 +26,11 @@ from typing import (
 )
 
 from async_generator import asynccontextmanager
-from eth_enr import ENRAPI
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import humanize_hash, to_tuple
-from eth_utils.toolz import groupby
+from sil_enr import ENRAPI
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import humanize_hash, to_tuple
+from sil_utils.toolz import groupby
 import trio
 
 

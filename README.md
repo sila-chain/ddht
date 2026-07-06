@@ -1,13 +1,13 @@
-# Discovery V5 DHT
+# Sila Discovery V5 DHT
 
-[![Join the chat at https://gitter.im/ethereum/ddht](https://badges.gitter.im/ethereum/ddht.svg)](https://gitter.im/ethereum/ddht?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Build Status](https://circleci.com/gh/ethereum/ddht.svg?style=shield)](https://circleci.com/gh/ethereum/ddht)
+[![Join the chat at https://gitter.im/sila/ddht](https://badges.gitter.im/sila/ddht.svg)](https://gitter.im/sila/ddht?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Build Status](https://circleci.com/gh/sila/ddht.svg?style=shield)](https://circleci.com/gh/sila/ddht)
 [![PyPI version](https://badge.fury.io/py/ddht.svg)](https://badge.fury.io/py/ddht)
 [![Python versions](https://img.shields.io/pypi/pyversions/ddht.svg)](https://pypi.python.org/pypi/ddht)
 [![Docs build](https://readthedocs.org/projects/ddht/badge/?version=latest)](http://ddht.readthedocs.io/en/latest/?badge=latest)
    
 
-Implementation of the P2P Discoveryv5 Protocol
+Sila implementation of the P2P Discoveryv5 Protocol
 
 Read more in the [documentation on ReadTheDocs](https://ddht.readthedocs.io/). [View the change log](https://ddht.readthedocs.io/en/latest/releases.html).
 
@@ -34,7 +34,7 @@ LOGLEVEL=WARNING:ddht.v5.packer.Packer ddht
 ## Developer Setup
 
 If you would like to hack on ddht, please check out the [Snake Charmers
-Tactical Manual](https://github.com/ethereum/snake-charmers-tactical-manual)
+Tactical Manual](https://github.com/sila/sila-tactical-manual)
 for information on how we do:
 
 - Testing
@@ -47,7 +47,7 @@ for information on how we do:
 You can set up your dev environment with:
 
 ```sh
-git clone git@github.com:ethereum/ddht.git
+git clone git@github.com:sila/ddht.git
 cd ddht
 virtualenv -p python3 venv
 . venv/bin/activate

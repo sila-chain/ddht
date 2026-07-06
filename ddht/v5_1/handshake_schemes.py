@@ -1,8 +1,8 @@
 from hashlib import sha256
 from typing import NamedTuple
 
-from eth_keys.datatypes import PrivateKey
-from eth_typing import NodeID
+from sil_keys.datatypes import PrivateKey
+from sil_typing import NodeID
 
 from ddht.handshake_schemes import BaseV4HandshakeScheme, HandshakeSchemeRegistry
 from ddht.v5_1.constants import ID_NONCE_SIGNATURE_PREFIX

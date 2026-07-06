@@ -1,4 +1,4 @@
-from eth_enr.sedes import ENRSedes
+from sil_enr.sedes import ENRSedes
 from rlp.sedes import Binary, CountableList, big_endian_int, binary, boolean
 
 from ddht.base_message import BaseMessage

@@ -1,9 +1,9 @@
 import itertools
 
-from eth_enr.constants import MAX_ENR_SIZE
-from eth_enr.sedes import ENRSedes
-from eth_enr.tools.factories import ENRFactory
-from eth_utils.toolz import sliding_window
+from sil_enr.constants import MAX_ENR_SIZE
+from sil_enr.sedes import ENRSedes
+from sil_enr.tools.factories import ENRFactory
+from sil_utils.toolz import sliding_window
 from hypothesis import given, settings
 from hypothesis import strategies as st
 import rlp

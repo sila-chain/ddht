@@ -2,7 +2,7 @@ import logging
 from typing import Iterator
 
 from async_service import Service
-from eth_typing import NodeID
+from sil_typing import NodeID
 
 from ddht._utils import every
 from ddht.kademlia import at_log_distance

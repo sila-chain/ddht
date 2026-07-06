@@ -1,6 +1,6 @@
 from typing import Dict, Tuple
 
-from eth_enr import ENR
+from sil_enr import ENR
 import factory
 
 from ddht.boot_info import BootInfo

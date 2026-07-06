@@ -2,7 +2,7 @@ import io
 import itertools
 import json
 
-from eth_utils.toolz import take
+from sil_utils.toolz import take
 import pytest
 import trio
 

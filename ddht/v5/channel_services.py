@@ -2,7 +2,7 @@ import logging
 from typing import NamedTuple
 
 from async_service import ManagerAPI, as_service
-from eth_utils import ValidationError
+from sil_utils import ValidationError
 from trio.abc import ReceiveChannel, SendChannel
 
 from ddht.datagram import InboundDatagram, OutboundDatagram

@@ -1,7 +1,7 @@
 import io
 
-from eth_keys import keys
-from eth_utils import decode_hex, to_int
+from sil_keys import keys
+from sil_utils import decode_hex, to_int
 import pytest
 
 from ddht.v5_1.constants import HEADER_PACKET_SIZE, WHO_ARE_YOU_PACKET_SIZE

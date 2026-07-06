@@ -14,7 +14,7 @@ def test_ddht_version():
 
 def test_ddht_help():
     child = pexpect.spawn("ddht --help")
-    child.expect("Discovery V5 DHT")
+    child.expect("Sila Discovery V5 DHT")
     child.expect("core:")
     child.expect("logging:")
     child.expect("network:")

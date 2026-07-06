@@ -1,11 +1,11 @@
 from socket import inet_ntoa
 from typing import Any, Iterable, List, Optional, Sequence, Tuple, TypedDict
 
-from eth_enr import ENR
-from eth_enr.abc import ENRAPI
-from eth_enr.exceptions import OldSequenceNumber
-from eth_typing import HexStr, NodeID
-from eth_utils import (
+from sil_enr import ENR
+from sil_enr.abc import ENRAPI
+from sil_enr.exceptions import OldSequenceNumber
+from sil_typing import HexStr, NodeID
+from sil_utils import (
     ValidationError,
     decode_hex,
     encode_hex,

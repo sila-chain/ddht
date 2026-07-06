@@ -1,7 +1,7 @@
 import secrets
 
-from eth_keys import keys
-from eth_utils import int_to_big_endian
+from sil_keys import keys
+from sil_utils import int_to_big_endian
 import factory
 
 

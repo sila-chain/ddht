@@ -1,8 +1,8 @@
 from typing import Iterable, Sequence, Tuple
 
-from eth_enr import ENRAPI
-from eth_enr.constants import MAX_ENR_SIZE
-from eth_enr.sedes import ENRSedes
+from sil_enr import ENRAPI
+from sil_enr.constants import MAX_ENR_SIZE
+from sil_enr.sedes import ENRSedes
 import rlp
 from rlp.sedes import CountableList
 

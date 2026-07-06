@@ -5,11 +5,11 @@ import time
 from typing import List, Optional, Tuple
 
 from async_service import Service
-from eth_enr import ENRAPI, ENRDatabaseAPI
-from eth_enr.exceptions import OldSequenceNumber
-from eth_typing import NodeID
-from eth_utils import encode_hex
-from eth_utils.toolz import take
+from sil_enr import ENRAPI, ENRDatabaseAPI
+from sil_enr.exceptions import OldSequenceNumber
+from sil_typing import NodeID
+from sil_utils import encode_hex
+from sil_utils.toolz import take
 from mypy_extensions import TypedDict
 import trio
 from trio.abc import SendChannel

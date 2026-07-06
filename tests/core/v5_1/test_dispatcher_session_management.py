@@ -1,4 +1,4 @@
-from eth_enr import OldSequenceNumber
+from sil_enr import OldSequenceNumber
 import pytest
 import trio
 

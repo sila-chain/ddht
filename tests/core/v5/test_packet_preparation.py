@@ -1,5 +1,5 @@
-from eth_enr import ENR
-from eth_utils import decode_hex, int_to_big_endian, is_list_like
+from sil_enr import ENR
+from sil_utils import decode_hex, int_to_big_endian, is_list_like
 from hypothesis import given
 import pytest
 import rlp

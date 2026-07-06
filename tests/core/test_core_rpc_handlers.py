@@ -2,10 +2,10 @@ import json
 import sqlite3
 
 from async_service import background_trio_service
-from eth_enr import ENR, QueryableENRDB
-from eth_enr.enr_manager import ENRManager
-from eth_enr.tools.factories import PrivateKeyFactory
-from eth_utils import decode_hex, to_bytes
+from sil_enr import ENR, QueryableENRDB
+from sil_enr.enr_manager import ENRManager
+from sil_enr.tools.factories import PrivateKeyFactory
+from sil_utils import decode_hex, to_bytes
 import pytest
 import trio
 from web3 import IPCProvider, Web3

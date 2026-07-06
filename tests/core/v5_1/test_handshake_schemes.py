@@ -1,7 +1,7 @@
 from hashlib import sha256
 
-from eth_keys.datatypes import NonRecoverableSignature, PrivateKey
-from eth_utils import ValidationError, decode_hex, keccak
+from sil_keys.datatypes import NonRecoverableSignature, PrivateKey
+from sil_utils import ValidationError, decode_hex, keccak
 from hypothesis import given
 from hypothesis import strategies as st
 import pytest

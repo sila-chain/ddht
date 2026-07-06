@@ -16,10 +16,10 @@ from typing import (
 import uuid
 
 from async_service import ServiceAPI
-from eth_enr import ENRAPI, ENRManagerAPI, IdentitySchemeAPI, QueryableENRDatabaseAPI
-from eth_keys import keys
-from eth_typing import NodeID
-from eth_utils import ExtendedDebugLogger, humanize_seconds
+from sil_enr import ENRAPI, ENRManagerAPI, IdentitySchemeAPI, QueryableENRDatabaseAPI
+from sil_keys import keys
+from sil_typing import NodeID
+from sil_utils import ExtendedDebugLogger, humanize_seconds
 import trio
 
 from ddht.abc import (

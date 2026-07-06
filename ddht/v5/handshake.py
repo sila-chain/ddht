@@ -1,10 +1,10 @@
 import secrets
 from typing import Any, Optional, Type
 
-from eth_enr.abc import ENRAPI, IdentitySchemeAPI
-from eth_keys.datatypes import PublicKey
-from eth_typing import NodeID
-from eth_utils import ValidationError, encode_hex
+from sil_enr.abc import ENRAPI, IdentitySchemeAPI
+from sil_keys.datatypes import PublicKey
+from sil_typing import NodeID
+from sil_utils import ValidationError, encode_hex
 
 from ddht.abc import HandshakeSchemeAPI, HandshakeSchemeRegistryAPI
 from ddht.exceptions import DecryptionError, HandshakeFailure

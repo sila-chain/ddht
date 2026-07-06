@@ -1,6 +1,6 @@
 from typing import Iterable, Tuple
 
-from eth_utils import encode_hex, to_dict
+from sil_utils import encode_hex, to_dict
 import trio
 
 from ddht.abc import RPCHandlerAPI

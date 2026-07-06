@@ -1,8 +1,8 @@
 from contextlib import AsyncExitStack
 
-from eth_enr import ENRManager, OldSequenceNumber
-from eth_enr.tools.factories import ENRFactory
-from eth_utils import ValidationError
+from sil_enr import ENRManager, OldSequenceNumber
+from sil_enr.tools.factories import ENRFactory
+from sil_utils import ValidationError
 import pytest
 import trio
 
@@ -276,7 +276,7 @@ async def test_network_lookup_many_enr_response(bob, alice_network, alice, bob_c
 
     first_enr = enr_manager.enr
 
-    enr_manager.update((b"eth2", b"\x00\x00"))
+    enr_manager.update((b"sil2", b"\x00\x00"))
 
     second_enr = enr_manager.enr
 
